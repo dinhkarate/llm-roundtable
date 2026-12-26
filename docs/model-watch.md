@@ -5,9 +5,9 @@ only bumped by hand, after a real CLI call (`roundtable.py doctor --probe`). Edi
 
 | Seat | Runs | Released | Newer on models.dev |
 |---|---|---|---|
-| fable | `claude-fable-5-1` | 2026-09-01 | none |
-| opus | `claude-opus-5-5` | 2026-09-22 | none |
-| codex | `gpt-6.1-sol` | 2026-09-29 | none |
+| fable | `claude-fable-5-1` | 2026-09-01 | `claude-fable-5-2` |
+| opus | `claude-opus-5-5` | 2026-09-22 | `claude-opus-5-6` |
+| codex | `gpt-6.1-sol` | 2026-09-29 | `gpt-6.2-sol-healthcare`, `gpt-6.1-sol-healthcare`, `gpt-6.2-sol` |
 | grok | `grok-4.7` | 2026-09-21 | none |
 | gemini | `gemini-3.8-flash-high` | 2026-09-02 | none |
-| opencode | `opencode/nemotron-3.5-super-vl-free` | 2026-10-15 | auto: newest free model matching muse-spark; fallback opencode/beam-free |
+| opencode | `opencode/deepseek-v4.1-flash-free` | 2026-12-14 | auto: newest free model matching muse-spark; fallback opencode/muse-ember-1.1-free |
